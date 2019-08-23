@@ -1,3 +1,4 @@
+![cod logo](https://github.com/hellcaster-05/randomname/blob/master/download1.png)
 ## welcome everyone
 [college](https://en.wikipedia.org/wiki/KLE_Technological_University)
 
