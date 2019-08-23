@@ -6,3 +6,7 @@
 |teamno|name|roll no|
 |------|----|-------|
 |1-----|kartik|730|
+
+## pertinent info
+* phase 1
+* phase 2
